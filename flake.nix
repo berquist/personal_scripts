@@ -38,6 +38,7 @@
           packages = with pkgs; [
             bash-language-server
             prek
+            shellcheck
             ty
             uv
           ];
