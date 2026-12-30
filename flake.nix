@@ -36,8 +36,10 @@
 
         devShells.default = pkgs.mkShellNoCC {
           packages = [
+            pkgs.bash-language-server
             pkgs.prek
             pkgs.uv
+            pkgs.ty
           ];
           shellHook = ''
             prek install --quiet
