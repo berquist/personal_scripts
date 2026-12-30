@@ -7,7 +7,7 @@ indent_style = space
 insert_final_newline = true
 trim_trailing_whitespace = true
 
-[*.{bash,sh}]
+[{*.bash,*.sh,.envrc*}]
 indent_size = 4
 # shfmt
 space_redirects = true
