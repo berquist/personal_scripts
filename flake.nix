@@ -38,8 +38,8 @@
           packages = with pkgs; [
             bash-language-server
             prek
-            uv
             ty
+            uv
           ];
           shellHook = ''
             prek install --quiet
