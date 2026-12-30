@@ -15,9 +15,11 @@ permissions: {}
 jobs:
   prechecks:
     uses: ./.github/workflows/pre-commit.yml
+  nix:
+    uses: ./.github/workflows/nix.yml
   all:
     name: CI success
-    needs: [prechecks]
+    needs: [prechecks, nix]
     runs-on: ubuntu-24.04
     steps:
       - name: Success
