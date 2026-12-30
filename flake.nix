@@ -37,6 +37,7 @@
         devShells.default = pkgs.mkShellNoCC {
           packages = with pkgs; [
             bash-language-server
+            nixd
             prek
             shellcheck
             ty
